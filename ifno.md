@@ -7,7 +7,7 @@ ifno Variable Value ...
 |パラメータ|型|説明|
 |--|--|--|
 |VariableName|Variable|変数名|
-|Value|int,float,string|値|
+|Value|int,float|値|
 
 ## 説明
 
