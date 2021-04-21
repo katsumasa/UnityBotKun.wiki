@@ -6,8 +6,7 @@
 ## 制限事項
 
 ### 拡張子
-T
-extAssetとして使用する為、拡張子には`txt`を使用して下さい。
+TextAssetとして使用する為、拡張子には`txt`を使用して下さい。
 
 
 ### 文字コード
@@ -17,4 +16,4 @@ extAssetとして使用する為、拡張子には`txt`を使用して下さい�
 ### EventScript API
 
 イベントスクリプト内では変数と幾つかのコマンドが用意されています。
-詳細に関しては[EventScript API](https://github.com/katsumasa/UnityBotKun/wiki/EventScript-API)
+詳細に関しては[変数について](https://github.com/katsumasa/UnityBotKun/wiki/Variable)と[EventScript API](https://github.com/katsumasa/UnityBotKun/wiki/EventScript-API)のページをご確認下さい。
