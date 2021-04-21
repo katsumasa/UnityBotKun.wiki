@@ -6,7 +6,7 @@ EventScript内では幾つかの命令が使用出来ます。
 
 |コマンド名|概要|
 |--|--|
-|touch|Touchイベントを発生させる|
+|[touch](https://github.com/katsumasa/UnityBotKun/wiki/touch/_edit)|Touchイベントを発生させる|
 |button|Buttonイベントを発生させる|
 |axisraw|AxisRawイベントを発生させる|
 |mousebutton|Mouseボタン入力イベントを発生させる|
