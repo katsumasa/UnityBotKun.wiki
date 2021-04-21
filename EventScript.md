@@ -14,4 +14,7 @@ extAssetとして使用する為、拡張子には`txt`を使用して下さい�
 
 文字コードにはUTF-8(BOM付き)を使用して下さい。
 
+### EventScript API
 
+イベントスクリプト内では変数と幾つかのコマンドが用意されています。
+詳細に関しては[EventScript API](https://github.com/katsumasa/UnityBotKun/wiki/EventScript-API)
