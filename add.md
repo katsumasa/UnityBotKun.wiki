@@ -17,10 +17,18 @@ add Variable Value Value
 
 ## 説明
 加算した結果を変数に代入します。
+同じ型通しの加算のみ可能ですが、string型に関しては、異なる型動詞の加算が可能です。
 
 ```
 int val
 
 : val = 100 + 200
 add val 100 200
+
+string buttonName
+
+add buttonName "ButtonName" 0
+
+button buttonName down
+wait sec 1.0
 ```
