@@ -10,7 +10,7 @@ EventScript内では幾つかの命令が使用出来ます。
 |[button](https://github.com/katsumasa/UnityBotKun/wiki/button)|Buttonイベントを発生させる|
 |[axisraw](https://github.com/katsumasa/UnityBotKun/wiki/axisraw)|AxisRawイベントを発生させる|
 |[mousebutton](https://github.com/katsumasa/UnityBotKun/wiki/mousebutton)|Mouseボタン入力イベントを発生させる|
-|mousepos|Mouseの座標移動イベントを発生させる  |
+|[mousepos](https://github.com/katsumasa/UnityBotKun/wiki/mousepos)|Mouseの座標移動イベントを発生させる  |
 
 ## 代入
 
