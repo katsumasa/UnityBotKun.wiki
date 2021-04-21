@@ -50,6 +50,7 @@ EventScript内では幾つかの命令が使用出来ます。
 
 |コマンド名|概要|
 |--|--|
-|[:](https://github.com/katsumasa/UnityBotKun/wiki/)|コメント行|
-|[print](https://github.com/katsumasa/UnityBotKun/wiki/)|コンソールに文字列を出力します|
+|[#](ttps://github.com/katsumasa/UnityBotKun/wiki/label)|ラベル|
+|[:](https://github.com/katsumasa/UnityBotKun/wiki/comment)|コメント行|
+|[print](https://github.com/katsumasa/UnityBotKun/wiki/print)|コンソールに文字列を出力します|
 
