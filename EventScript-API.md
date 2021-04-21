@@ -22,7 +22,7 @@ EventScript内では幾つかの命令が使用出来ます。
 
 |コマンド名|概要|
 |--|--|
-|add|加算処理を行う|
+|[add](https://github.com/katsumasa/UnityBotKun/wiki/add)|加算処理を行う|
 |sub|減算処理を行う|
 |mul|乗算を処理行う|
 |div|除算処理を行う|
