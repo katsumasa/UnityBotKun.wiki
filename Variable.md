@@ -47,3 +47,35 @@ set b d
 set c f
 ```
 
+## 予約語
+
+いくつかの変数はSystem側でプリセット済みです。
+これらの変数はイベント関数実行時の引数で使用することを想定しています。
+
+
+### int型のプリセット値
+
+|変数名|プリセット値|
+|--|--|
+|fingerId|-4|
+
+### string型のプリセット値
+
+|変数名|プリセット値|
+|--|--|
+|begin|"begin"|
+|move|"move"|
+|ended|"ended"|
+|down|"down"|
+|up|"up"|
+|jump|"jump"|
+|fire1|"Fire1"|
+|fire2|"Fire2"|
+|fire3|"Fire3"|
+|submit|StandaloneInputModuleOverrideで設定されている`submitButton`の値|
+|cancel|StandaloneInputModuleOverrideで設定されている`cancelButton`の値|
+|horizontal|StandaloneInputModuleOverrideで設定されている`horizontalAxis`の値|
+|vertical|StandaloneInputModuleOverrideで設定されている`verticalAxis`の値|
+|frame|"frame"|
+|sec|"sec"|
+|sceneChanged|"sceneChanged"|
