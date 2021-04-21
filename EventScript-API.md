@@ -16,7 +16,7 @@ EventScript内では幾つかの命令が使用出来ます。
 
 |コマンド名|概要|
 |--|--|
-|set|左辺の変数に右辺の変数もしくは値をセットする|
+|[set](https://github.com/katsumasa/UnityBotKun/wiki/set)|左辺の変数に右辺の変数もしくは値をセットする|
 
 ## 四則演算
 
