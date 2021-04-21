@@ -24,32 +24,32 @@ EventScript内では幾つかの命令が使用出来ます。
 |--|--|
 |[add](https://github.com/katsumasa/UnityBotKun/wiki/add)|加算処理を行う|
 |[sub](https://github.com/katsumasa/UnityBotKun/wiki/sub)|減算処理を行う|
-|mul|乗算を処理行う|
-|div|除算処理を行う|
+|[mul](https://github.com/katsumasa/UnityBotKun/wiki/mul)|乗算を処理行う|
+|[div](https://github.com/katsumasa/UnityBotKun/wiki/div)|除算処理を行う|
 
 ## 条件分岐
 
 |コマンド名|概要|
 |--|--|
-|ifeq|比較する項目が等しい場合、後に続くコマンドを実行する|
-|ifno|比較する項目が等しくない場合、後に続くコマンドを実行する|
-|ifls|比較する項目の左辺が右辺未満の場合、後に続くコマンドを実行する|
-|ifle|比較する項目の左辺が右辺以下の場合、後に続くコマンドを実行する|
-|ifgr|比較する項目の左辺が右辺より大きい場合、後に続くコマンドを実行する|
-|ifge|比較する項目の左辺が右辺以上の場合、後に続くコマンドを実行する|
+|[ifeq](https://github.com/katsumasa/UnityBotKun/wiki/ifeq)|比較する項目が等しい場合、後に続くコマンドを実行する|
+|[ifno](https://github.com/katsumasa/UnityBotKun/wiki/ifno)|比較する項目が等しくない場合、後に続くコマンドを実行する|
+|[ifls](https://github.com/katsumasa/UnityBotKun/wiki/ifls)|比較する項目の左辺が右辺未満の場合、後に続くコマンドを実行する|
+|[ifle](https://github.com/katsumasa/UnityBotKun/wiki/ifle)|比較する項目の左辺が右辺以下の場合、後に続くコマンドを実行する|
+|[ifgr](https://github.com/katsumasa/UnityBotKun/wiki/ifgr)|比較する項目の左辺が右辺より大きい場合、後に続くコマンドを実行する|
+|[ifge](https://github.com/katsumasa/UnityBotKun/wiki/ifge)|比較する項目の左辺が右辺以上の場合、後に続くコマンドを実行する|
 
 
 ## イベントスクリプト制御系
 
 |コマンド名|概要|
 |--|--|
-|goto|指定されたラベルの行へジャンプします|
-|wait|指定された条件を満たす迄、イベントスクリプトの実行を停止します。|
+|[goto](https://github.com/katsumasa/UnityBotKun/wiki/goto)|指定されたラベルの行へジャンプします|
+|[wait](https://github.com/katsumasa/UnityBotKun/wiki/wait)|指定された条件を満たす迄、イベントスクリプトの実行を停止します。|
 
 ## その他
 
 |コマンド名|概要|
 |--|--|
-|:|コメント行|
-|print|コンソールに文字列を出力します|
+|[:](https://github.com/katsumasa/UnityBotKun/wiki/)|コメント行|
+|[print](https://github.com/katsumasa/UnityBotKun/wiki/)|コンソールに文字列を出力します|
 
