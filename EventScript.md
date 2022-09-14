@@ -18,4 +18,4 @@ TextAssetとして使用する為、拡張子には`txt`を使用して下さい
 イベントスクリプト内では変数と幾つかのコマンドが用意されています。
 詳細に関しては[変数について](https://github.com/katsumasa/UnityBotKun/wiki/Variable)と[EventScript API](https://github.com/katsumasa/UnityBotKun/wiki/EventScript-API)のページをご確認下さい。
 
-また、[イベントスクリプトのサンプル](https://github.com/katsumasa/UnityBotKun/tree/develop/Sample)が同梱されていますのでそちらもご確認下さい。
+また、[イベントスクリプトのサンプル](https://github.com/katsumasa/UnityBotKun/tree/main/Sample)が同梱されていますのでそちらもご確認下さい。
